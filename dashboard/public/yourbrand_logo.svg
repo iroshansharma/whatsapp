@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="100%" height="100%">
+  <defs>
+    <!-- Brand Gradient -->
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" /> <!-- Emerald 500 -->
+      <stop offset="100%" stop-color="#06B6D4" /> <!-- Cyan 500 -->
+    </linearGradient>
+    
+    <!-- Text Gradient -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Logo Mark (Icon) -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Glow / Background Ring -->
+    <circle cx="40" cy="40" r="38" fill="none" stroke="url(#brandGradient)" stroke-width="1.5" opacity="0.3" />
+    
+    <!-- Inner Chat Bubble Shield -->
+    <path d="M 40,8 C 22.3,8 8,22.3 8,40 C 8,47.2 10.4,53.8 14.5,59.2 L 9,72 L 22.5,67.8 C 27.5,70.5 33.6,72 40,72 C 57.7,72 72,57.7 72,40 C 72,22.3 57.7,8 40,8 Z" 
+          fill="url(#brandGradient)" />
+
+    <!-- Sleek Messaging Waves (White) -->
+    <path d="M 28,34 H 52 M 28,42 H 46 M 28,50 H 38" 
+          stroke="#FFFFFF" 
+          stroke-width="4.5" 
+          stroke-linecap="round" 
+          opacity="0.9" />
+
+    <!-- Lightning / Spark Bolt of Speed -->
+    <path d="M 46,45 L 36,58 L 41,58 L 37,70 L 49,55 L 43,55 Z" 
+          fill="#F59E0B" 
+          opacity="0.95" 
+          transform="scale(0.5) translate(30, 25)" />
+  </g>
+
+  <!-- Brand Typography -->
+  <g transform="translate(105, 0)">
+    <!-- Main Title: YourBrand -->
+    <text x="0" y="52" 
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+          font-size="34px" 
+          font-weight="800" 
+          letter-spacing="0.5px"
+          fill="url(#textGradient)">YourBrand</text>
+    
+    <!-- Subtitle / Suite Name: WA PANEL -->
+    <text x="0" y="80" 
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+          font-size="16px" 
+          font-weight="700" 
+          letter-spacing="4px" 
+          fill="#10B981">WA PANEL</text>
+  </g>
+</svg>

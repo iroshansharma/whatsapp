@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+  <defs>
+    <!-- Brand Gradient -->
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Glow / Background Ring -->
+  <circle cx="40" cy="40" r="38" fill="none" stroke="url(#brandGradient)" stroke-width="2" opacity="0.3" />
+  
+  <!-- Chat Bubble Shield -->
+  <path d="M 40,8 C 22.3,8 8,22.3 8,40 C 8,47.2 10.4,53.8 14.5,59.2 L 9,72 L 22.5,67.8 C 27.5,70.5 33.6,72 40,72 C 57.7,72 72,57.7 72,40 C 72,22.3 57.7,8 40,8 Z" 
+        fill="url(#brandGradient)" />
+
+  <!-- Messaging Waves -->
+  <path d="M 28,34 H 52 M 28,42 H 46 M 28,50 H 38" 
+        stroke="#FFFFFF" 
+        stroke-width="5" 
+        stroke-linecap="round" />
+</svg>
